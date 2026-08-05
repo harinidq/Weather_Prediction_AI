@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather Forecasting AI</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+
+            background:linear-gradient(135deg,#74b9ff,#0984e3);
+
+            height:100vh;
+
+            display:flex;
+
+            justify-content:center;
+
+            align-items:center;
+
+        }
+
+        .box{
+
+            width:480px;
+
+            background:white;
+
+            padding:35px;
+
+            border-radius:18px;
+
+            box-shadow:0 15px 40px rgba(0,0,0,.25);
+
+            text-align:center;
+
+        }
+
+        h1{
+
+            color:#0d6efd;
+
+            margin-bottom:25px;
+
+        }
+
+        input{
+
+            width:100%;
+
+            padding:14px;
+
+            font-size:18px;
+
+            border:2px solid #ddd;
+
+            border-radius:10px;
+
+            margin-bottom:20px;
+
+        }
+
+        input:focus{
+
+            outline:none;
+
+            border-color:#0d6efd;
+
+        }
+
+        button{
+
+            width:100%;
+
+            padding:14px;
+
+            font-size:18px;
+
+            border:none;
+
+            border-radius:10px;
+
+            background:#0d6efd;
+
+            color:white;
+
+            cursor:pointer;
+
+            transition:.3s;
+
+        }
+
+        button:hover{
+
+            background:#0b5ed7;
+
+        }
+
+        .result{
+
+            margin-top:30px;
+
+            padding:20px;
+
+            background:#f4f9ff;
+
+            border-radius:15px;
+
+            text-align:left;
+
+        }
+
+        .result h2{
+
+            text-align:center;
+
+            color:#0d6efd;
+
+            margin-bottom:20px;
+
+        }
+
+        .result p{
+
+            font-size:19px;
+
+            margin:12px 0;
+
+        }
+
+        .error{
+
+            color:red;
+
+            font-size:18px;
+
+            margin-top:20px;
+
+            font-weight:bold;
+
+        }
+
+        footer{
+
+            margin-top:25px;
+
+            color:gray;
+
+            font-size:14px;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+    <h1>🌤 Weather Forecasting AI</h1>
+
+    <form action="/predict" method="POST">
+
+        <input
+            type="text"
+            name="city"
+            placeholder="Enter City Name"
+            required>
+
+        <button type="submit">
+
+            🔍 Predict Tomorrow
+
+        </button>
+
+    </form>
+
+    {% if error %}
+
+        <p class="error">{{ error }}</p>
+
+    {% endif %}
+
+    {% if predicted_temp %}
+
+    <div class="result">
+
+        <h2>Prediction Result</h2>
+
+        <p>📍 <b>City :</b> {{ city }}</p>
+
+        <p>🌡 <b>Current Temperature :</b> {{ current_temp }} °C</p>
+
+        <p>🤖 <b>Tomorrow Prediction :</b> {{ predicted_temp }} °C</p>
+
+        <p>☁ <b>Weather Condition :</b> {{ condition }}</p>
+
+    </div>
+
+    {% endif %}
+
+    <footer>
+
+        AI Powered Weather Forecast using Random Forest & OpenWeather API
+
+    </footer>
+
+</div>
+
+</body>
+
+</html>

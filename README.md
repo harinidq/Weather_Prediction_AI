@@ -105,6 +105,72 @@ http://127.0.0.1:5000
 - View current weather
 - Get tomorrow's predicted temperature
 
+# 📸 Application Screenshots
+
+## Home Page
+
+<img width="1913" height="955" alt="image" src="https://github.com/user-attachments/assets/3e99c408-baf5-4fa6-b03e-a479fd636f85" />
+
+
+---
+
+## Prediction Result
+
+<img width="1911" height="947" alt="image" src="https://github.com/user-attachments/assets/b605e5f2-6d16-495d-99c9-97f163b4dac0" />
+
+
+---
+
+# 📊 Data Visualization
+
+## Temperature Distribution
+
+<img width="800" height="500" alt="Figure_1" src="https://github.com/user-attachments/assets/09a2a761-37f7-4199-b354-97168e39fffa" />
+
+
+
+---
+
+## Humidity Distribution
+
+<img width="800" height="500" alt="Figure_2" src="https://github.com/user-attachments/assets/8e913beb-5945-44e5-87ff-21a2f10ecb53" />
+
+
+---
+
+## Temperature vs Humidity
+
+<img width="800" height="500" alt="Figure_3" src="https://github.com/user-attachments/assets/6e1df9d0-e2e7-46f3-a318-f8f58938e226" />
+
+
+---
+
+## Monthly Average Temperature
+
+<img width="800" height="500" alt="Figure_4" src="https://github.com/user-attachments/assets/38a2d75a-4f3f-4373-ae55-31c607bae14c" />
+
+
+---
+
+## Correlation Heatmap
+
+<img width="766" height="751" alt="Figure_5" src="https://github.com/user-attachments/assets/a53e35b3-eecc-4d97-ba25-e88a757ada2b" />
+
+
+---
+
+## Feature Importance
+
+<img width="1000" height="800" alt="Figure_6" src="https://github.com/user-attachments/assets/12c56da4-9e42-4c08-ae2e-65e235c1c345" />
+
+
+---
+
+## Model Comparison
+
+<img width="800" height="500" alt="Figure_7" src="https://github.com/user-attachments/assets/787d95b0-0ac7-4035-9288-154760ee0f80" />
+
+
 ## 👩‍💻 Author
 
 **Harini M D**

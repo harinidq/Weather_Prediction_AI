@@ -15,14 +15,11 @@ An AI-powered weather forecasting web application built using Python, Flask, Mac
 - Python
 - Flask
 - Scikit-learn
-- TensorFlow (ANN)
-- Random Forest
-- Decision Tree
-- Linear Regression
 - Pandas
 - NumPy
+- Matplotlib
 - OpenWeather API
-- HTML & CSS
+- Joblib
 
 ## 📊 Model Comparison
 

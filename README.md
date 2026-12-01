@@ -167,6 +167,26 @@ http://127.0.0.1:5000
 
 <img width="800" height="500" alt="Figure_7" src="https://github.com/user-attachments/assets/787d95b0-0ac7-4035-9288-154760ee0f80" />
 
+## 📊 Power BI Analytics Dashboard
+
+An interactive dashboard built on ~95K hourly weather records.
+
+**Data cleaning (Power Query):**
+- Removed 1,334 invalid and duplicate records (96,453 → 95,119 rows), including zero-value pressure and humidity readings
+- Standardized missing Precip Type values to "Unknown"
+- Corrected data types and created Date, Year and Month fields
+
+**Dashboard includes:**
+- KPI cards: total records, average humidity, average and max temperature
+- Monthly temperature trend, temperature vs humidity scatter plot, weather-type frequency
+- Slicers: Month, Year, Precip Type
+- DAX measure: Feels Like Gap (apparent minus actual temperature)
+
+**Key insights:** temperature peaks in July–August, and humidity falls as temperature rises.
+
+<img width="970" height="540" alt="Screenshot 2026-12-01 220244" src="https://github.com/user-attachments/assets/70b18a32-844d-43df-880f-bf3bbeaa751e" />
+
+
 
 ## 👩‍💻 Author
 
